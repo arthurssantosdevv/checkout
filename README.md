@@ -123,6 +123,12 @@ python -m venv venv
 
 Ativar o ambiente:
 
+**Garanta que seu ambiente está liberado para ambiente virtual**
+
+```bash
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
 **Windows**
 
 ```bash
